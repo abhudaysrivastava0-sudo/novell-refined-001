@@ -1,0 +1,9 @@
+[submodule "novell-fashion"]
+	path = novell-fashion
+	url = git@github.com:abhudaysrivastava0-sudo/novell-fashion.git
+[submodule "Novelfashionstore"]
+	path = Novelfashionstore
+	url = git@github.com:abhudaysrivastava0-sudo/Novelfashionstore.git
+[submodule "norvelle-encore"]
+	path = norvelle-encore
+	url = git@github.com:abhudaysrivastava0-sudo/norvelle-encore.git
